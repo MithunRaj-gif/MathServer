@@ -38,7 +38,8 @@ Publish the website in the given URL.
 
 
 ## HOMEPAGE:
-
+![alt text](image-1.png)
 
 ## RESULT:
 The program for performing server side processing is completed successfully.
+![alt text](image.png)
